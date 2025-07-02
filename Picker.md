@@ -147,11 +147,9 @@ get_footer_string_startup | bool | False | Whether to fetch footer string on sta
 display_infobox | bool | False | Show side infobox.
 infobox_items | list[list[str]] | [] | Items in the infobox.
 infobox_title | str | "" | Title of the infobox.
--- | -- | -- | --
 
 
----
-## Not documented
+# Not yet documented
 Name | Type | Default | Description
 -- | -- | -- | --
 column_widths | list | [] | Custom widths for each column.
