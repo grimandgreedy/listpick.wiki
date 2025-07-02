@@ -1,4 +1,7 @@
 # Picker
+
+**Note: This wiki is still in construction and is incomplete**
+
 The Picker class is a versatile, terminal-based table picker component built on curses. It provides interactive selection, filtering, pagination, sorting, and customizable UI features. This guide documents all configuration options available in the constructor. It is the heart of the listpick library.
 
 In this page I will go through all of the options that can be given for a Picker object. This a basic template for setting up the environment and starting the Picker:
