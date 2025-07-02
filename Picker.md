@@ -144,10 +144,13 @@ footer_timer | float | 1 | Refresh rate for footer string.
 get_footer_string_startup | bool | False | Whether to fetch footer string on startup.
 
 ## Infobox
+Name | Type | Default | Description
+-- | -- | -- | --
 display_infobox | bool | False | Show side infobox.
 infobox_items | list[list[str]] | [] | Items in the infobox.
 infobox_title | str | "" | Title of the infobox.
 
+---
 
 # Not yet documented
 Name | Type | Default | Description
